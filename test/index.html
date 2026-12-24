@@ -27,7 +27,10 @@ header,nav,.row,.controls,.tools,.item{display:flex;align-items:center}
 header,nav,.row,.tools{justify-content:space-between;gap:12px}
 .eyebrow{color:var(--budget-label);letter-spacing:.14em;font:700 11px/1.5 system-ui}
 h1{margin:2px 0 0;font-size:clamp(25px,2.35vw,36px);line-height:1.35;letter-spacing:-.055em}
-#map-settings{position:relative;flex:none;align-self:center}
+#map-settings{position:relative;display:flex;flex:none;align-self:center}
+#budget-map #guide-link{display:grid;place-items:center;width:38px;height:38px;color:var(--budget-secondary);outline:none;-webkit-tap-highlight-color:transparent}
+#budget-map #guide-link:hover{color:var(--budget-accent)}
+#budget-map #guide-link:focus-visible{outline:2px solid var(--budget-focus);outline-offset:1px}
 #options-button{display:grid;place-items:center;width:38px;height:38px;color:var(--budget-secondary);border:0;background:none}
 #options-button:hover,#options-button[aria-expanded=true]{color:var(--budget-accent)}
 #shape-controls{position:absolute;right:0;top:calc(100% + 8px);z-index:10;width:min(278px,calc(100vw - 32px));padding:16px;background:var(--budget-panel);border:1px solid var(--budget-line);border-radius:14px;box-shadow:0 6px 24px color-mix(in srgb,var(--budget-ink) 12%,transparent);font-size:14px}
@@ -131,6 +134,10 @@ footer{display:flex;justify-content:flex-end;padding:13px 1px 0;font-size:12px}
 <header>
 <div><div class="eyebrow">VORONOI BUBBLE</div><h1>2027 정부 예산 지도</h1></div>
 <div id="map-settings">
+<a id="guide-link" href="./guide/" aria-label="예산 지도 읽는 법" title="예산 지도 읽는 법">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round">
+<circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 4.5 2.6c-1 .6-1.5 1-1.5 2.4M12 17h.01"/></svg>
+</a>
 <button id="options-button" type="button" aria-label="지도 옵션" aria-expanded="false" aria-controls="shape-controls">
 <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round">
 <path d="M9.9 2h4.2l.55 2.6 1.95 1.12 2.54-.8 2.1 3.64-1.97 1.8v3.28l1.97 1.8-2.1 3.64-2.54-.8-1.95 1.12-.55 2.6H9.9l-.55-2.6-1.95-1.12-2.54.8-2.1-3.64 1.97-1.8v-3.28l-1.97-1.8 2.1-3.64 2.54.8L9.35 4.6Z"/>
@@ -397,7 +404,9 @@ function leaveBubble(index){
 
 function sync({view:controller,selected:n,level}) {
   const refresh = selected!==n || currentLevel!==level || !view;
+  const moved = view===controller && selected!==n;
   view=controller; selected=n; currentLevel=level;
+  if(moved) syncLink();
   $('#stage').textContent=levels[level]+' · '+(view.depths.indexOf(level)+1)+' / '+view.depths.length;
   if(refresh) panel();
 }
@@ -524,10 +533,10 @@ function emptyResults(){
   $('#list').replaceChildren();
   busy(false);
 }
-async function regroup({reset=false}={}){
+async function regroup({reset=false,focus=[]}={}){
   cancelLayout();
   const chosen=updateChecks();
-  syncLink();
+  syncLink(focus);
   const outerRound=roundInput.valueAsNumber;
   const filter=linkedAgency;
   const text=query.value.trim(), term=normalize(text);
@@ -567,6 +576,12 @@ async function regroup({reset=false}={}){
           view.draw();
         });
       }
+    }
+    if(focus.length){
+      let target=view.root;
+      for(const key of focus)target=target?.children?.find(child=>child.data.key===key);
+      if(target)view.focus(target,false);
+      else syncLink([]);
     }
     showWorkKey();
     busy(false);
@@ -644,7 +659,7 @@ palette.onchange=()=>{
 // A Korean IME can keep the last syllable composing until focus moves.
 // Debounce the actual input value and ignore the duplicate commit event.
 function search(){
-  syncLink();
+  syncLink(query.value.trim()===activeQuery ? undefined : []);
   if(query.value.trim()===activeQuery && !pendingLayout && !searchTimer)return;
   cancelLayout();
   const term=normalize(query.value);
@@ -666,13 +681,15 @@ $('#plus').onclick=()=>view.scaleBy(1.7);
 $('#minus').onclick=()=>view.scaleBy(1/1.7);
 // Keep the existing hash format. URLSearchParams distinguishes an AND (+)
 // from an OR (space), including searches copied during the input debounce.
-function syncLink(){
+// A full path distinguishes projects with the same name in different ministries.
+function syncLink(focus=selected?.parent ? view.path(selected).slice(1).map(n=>n.data.key) : []){
   const url=new URL(location.href);
   const params=new URLSearchParams(url.hash.slice(1));
   const selectedFields=inputs.filter(i=>i.checked).map(i=>i.value).join(',');
   const values={
     q:query.value.trim(),
     basis:'',
+    focus:focus.length ? JSON.stringify(focus) : '',
     bubble:frames.length ? JSON.stringify(frames) : '',
     agency:linkedAgency,
     levels:selectedFields===data.defaultFields.join(',') ? '' : selectedFields,
@@ -697,7 +714,12 @@ function restoreLink(){
   const shape=params.get('outerRound')?.trim();
   restoreRound(shape && +shape>=0 && +shape<=100 ? +shape : data.outerRound);
   query.value=params.get('q')??'';
-  regroup({reset:true});
+  let focus=[];
+  try{
+    const path=JSON.parse(params.get('focus'));
+    if(Array.isArray(path) && path.length<=names.length && path.every(key=>typeof key==='string'))focus=path;
+  }catch{ /* An incomplete shared link opens the overview. */ }
+  regroup({reset:true,focus});
 }
 $('#budget-map').inert=false;
 window.addEventListener('hashchange',restoreLink);
