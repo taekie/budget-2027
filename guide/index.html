@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 정부 예산 지도 읽는 법 | 어피니티버블</title>
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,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">
+<link rel="icon" type="image/svg+xml" sizes="any" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2032%2032%22%3E%3Ctitle%3E2027%20%EC%A0%95%EB%B6%80%20%EC%98%88%EC%82%B0%20%EC%A7%80%EB%8F%84%3C/title%3E%3Cstyle%3Esvg%7B--edge:%23243f39;--welfare:%23bada95;--economy:%2399c4e7;--education:%23e8ce8c;--administration:%23c3b2e6;--defence:%23eeb3aa;--land:%2395dace%7D%3C/style%3E%3Cg%20stroke=%22var(--edge)%22%20stroke-width=%221.9%22%20stroke-linejoin=%22round%22%3E%3Cpath%20fill=%22var(--welfare)%22%20d=%22M1%2016C1%204%203%201%2012%201L16%2010%2011%2017Z%22/%3E%3Cpath%20fill=%22var(--economy)%22%20d=%22M12%201H22L20%209%2016%2010Z%22/%3E%3Cpath%20fill=%22var(--education)%22%20d=%22M22%201C29%201.5%2031%205%2031%2014L24%2017%2020%209Z%22/%3E%3Cpath%20fill=%22var(--administration)%22%20d=%22M1%2016L11%2017%2016%2023%2013%2031C3%2031%201%2028%201%2016Z%22/%3E%3Cpath%20fill=%22var(--defence)%22%20d=%22M11%2017L16%2010%2020%209%2024%2017%2016%2023Z%22/%3E%3Cpath%20fill=%22var(--land)%22%20d=%22M13%2031L16%2023%2024%2017%2031%2014C31%2029%2030%2031%2013%2031Z%22/%3E%3C/g%3E%3C/svg%3E">
+<meta name="description" content="2027년 정부 예산 지도에서 기초연금 예산을 찾아보고, 농업·농촌 사업만 따로 펼치거나 검색한 지도를 공유해 보세요.">
+<style>
+:root{--budget-paper:#f8f8f4;--budget-ink:#202923;--budget-panel:#fff;--budget-focus:#18796d;--budget-accent:#20675a;--budget-number:#981925;--budget-line:#dadfd7;--budget-muted:#596961;--budget-hairline:#eff1ee;--budget-hover:#f2f6f3;--budget-soft:#f5f7f4;--budget-secondary:#52655c;--budget-quiet:#69746e;--budget-label:#35766b;--budget-check:#266354;--budget-separator:#89968e;--guide-tint:#e4eee8;--guide-shade:rgba(25,36,31,.82);}
+body:has(#budget-guide){display:block;margin:0;background:var(--budget-paper);font-family:"Pretendard Variable","Apple SD Gothic Neo",sans-serif!important}
+.nb-container:has(#budget-guide){display:block;width:100%;max-width:none;padding:0;margin:0}
+#budget-guide,#budget-guide *{box-sizing:border-box}
+#budget-guide{zoom:1;width:min(100% - 9vw,1000px);margin:auto;padding:30px 0 64px;color:var(--budget-ink);font:17px/1.7 "Pretendard Variable","Apple SD Gothic Neo",sans-serif;letter-spacing:-.022em;word-break:keep-all;overflow-wrap:anywhere}
+#budget-guide :is(header,footer){display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+#budget-guide .brand{color:var(--budget-label);font:700 11px/1.5 system-ui;letter-spacing:.14em}
+#budget-guide :is(a,button){font:inherit;letter-spacing:inherit;color:inherit;background:none;outline:none;cursor:pointer;border:0;padding:0;text-decoration:none;-webkit-tap-highlight-color:transparent}
+#budget-guide :is(a,button):focus-visible{outline:2px solid var(--budget-focus);outline-offset:4px}
+#budget-guide a:hover{text-decoration:underline;text-underline-offset:4px}
+#budget-guide a.open{display:inline-block;color:var(--budget-accent);font-weight:700;font-size:15px;white-space:nowrap}
+#budget-guide :is(h1,h2,h3,figure,p){margin:0;padding:0}
+#budget-guide :is(h1,h2,h3){font-weight:760;line-height:1.28;letter-spacing:-.048em;color:var(--budget-ink);text-wrap:balance}
+#budget-guide h1{margin:52px 0 14px;font-size:clamp(31px,4.6vw,52px)}
+#budget-guide h2{display:flex;align-items:baseline;gap:14px;margin-bottom:20px;font-size:clamp(23px,3vw,31px)}
+#budget-guide .num{flex:none;font:700 .63em/1.2 system-ui;letter-spacing:-.04em;color:var(--budget-label)}
+#budget-guide h3{font-size:21px;margin-bottom:12px}
+#budget-guide .intro{font-size:clamp(17px,2vw,20px);color:var(--budget-secondary);max-width:100%}
+#budget-guide section{margin-top:clamp(72px,9vw,118px)}
+#budget-guide .first{margin-top:52px}
+#budget-guide .play-guide{display:inline-flex;gap:8px;align-items:center;color:var(--budget-accent);font-size:16px;font-weight:700;margin-top:12px;min-height:44px}
+#budget-guide .play-guide:hover{text-decoration:underline;text-underline-offset:4px}
+#budget-guide .play-guide[aria-expanded="true"] svg{transform:rotate(90deg)}
+#budget-guide video{display:block;margin-top:10px;aspect-ratio:16/9;width:100%;height:auto;border-radius:10px;outline:none;-webkit-tap-highlight-color:transparent}
+#budget-guide video:focus-visible{outline:2px solid var(--budget-focus);outline-offset:4px}
+#budget-guide p{max-width:740px;text-wrap:pretty}
+#budget-guide p+p{margin-top:14px}
+#budget-guide p+a.open{margin-top:18px}
+#budget-guide :is(.note,figcaption,footer){color:var(--budget-muted);font-size:15px;line-height:1.6}
+#budget-guide .money{color:var(--budget-number)}
+#budget-guide .shot{display:block;width:100%;cursor:zoom-in}
+#budget-guide img{display:block;width:100%;height:auto;border-radius:10px}
+#budget-guide figcaption{margin-top:10px}
+#budget-guide .first figure{margin-top:24px}
+#budget-guide .first figcaption{text-align:center;font-size:14px}
+#budget-guide .split{display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:5%}
+#budget-guide .panel{grid-template-columns:36% 1fr}
+#budget-guide .panel .shot{max-width:292px;justify-self:center}
+#budget-guide .interactive{margin:28px 0;grid-template-columns:minmax(305px,1fr) 1.85fr;gap:4%}
+#budget-guide [hidden]{display:none}
+#budget-guide .interactive figcaption{text-align:right}
+#budget-guide .choices{display:grid;gap:4px}
+#budget-guide .choices button{display:flex;align-items:center;text-align:left;gap:10px;padding:13px 16px;border-radius:10px;font-size:16px;line-height:1.5}
+#budget-guide .choices small{min-width:49px;color:var(--budget-muted);font-size:13px}
+#budget-guide .choices span{margin-left:auto;font-variant-numeric:tabular-nums;font-size:15px}
+#budget-guide .choices button:hover{background:var(--budget-panel)}
+#budget-guide .choices [aria-pressed=true]{background:var(--guide-tint);color:var(--budget-accent)}
+#budget-guide .choices .mode{flex-wrap:wrap;gap:1px;font-size:19px}
+#budget-guide .mode small{width:100%;font-size:15px}
+#budget-guide :is(.pair,.searches){display:grid;grid-template-columns:repeat(2,1fr);gap:32px;margin:30px 0}
+#budget-guide .checks{max-width:490px;margin:30px auto 18px}
+#budget-guide .searches{grid-template-columns:repeat(3,1fr)}
+#budget-guide .searches h3{margin-bottom:0}
+#budget-guide .searches p{font-size:15px;color:var(--budget-muted);margin:3px 0 14px}
+#budget-guide .searches img{aspect-ratio:292/306;object-fit:contain;object-position:top}
+#budget-guide footer{margin-top:92px}
+#budget-guide dialog{margin:auto;padding:0;border:0;background:var(--budget-paper);border-radius:12px;width:max-content;max-width:96vw;max-height:95dvh;color:var(--budget-ink);overscroll-behavior:contain}
+#budget-guide dialog::backdrop{background:var(--guide-shade)}
+#budget-guide dialog form{position:sticky;left:0;top:0;z-index:1;text-align:right;padding:8px 16px;margin:0;background:var(--budget-paper);font-size:15px;font-weight:700}
+#budget-guide dialog img{width:auto;max-width:min(94vw,1480px);max-height:84dvh;object-fit:contain}
+body:has(#budget-guide dialog[open]){overflow:hidden}
+@media(max-width:760px){
+ #budget-guide{width:90%;padding:20px 0 40px;font-size:16px}
+ #budget-guide h1{margin-top:36px}
+ #budget-guide h2{gap:9px;margin-bottom:14px}
+ #budget-guide .split,#budget-guide .searches{grid-template-columns:1fr;gap:20px}
+ #budget-guide .interactive{margin:18px 0}
+ #budget-guide .choices button{padding:9px 10px;font-size:15px}
+ #budget-guide .choices .mode{font-size:16px}
+ #budget-guide .choices .mode small{width:auto;font-size:14px;margin-left:14px}
+ #budget-guide .mode span{order:1}
+ #budget-guide .pair{grid-template-columns:1fr}
+ #budget-guide .searches{gap:34px}
+ #budget-guide .searches figure{max-width:320px;width:100%;justify-self:center}
+ #budget-guide .searches img{aspect-ratio:auto}
+ #budget-guide dialog img{max-width:none;width:min(160vw,820px);max-height:none}
+ #budget-guide dialog img.compact{width:94vw}
+ #budget-guide .brand{font-size:10px}
+ #budget-guide header a.open{font-size:14px}
+}
+</style>
+</head>
+<body>
+<main id="budget-guide">
+<header><span class="brand">VORONOI BUBBLE</span><a class="open" href="../" target="_blank" rel="noopener">예산 지도 열기<span aria-hidden="true"> ↗</span></a></header>
+<h1>2027 정부 예산 지도 읽는 법</h1>
+<p class="intro">한 해 예산에서 기초연금은 얼마나 될까요? 보건복지부에서 출발해 세부사업까지 따라가 봅니다.</p>
+
+<a class="play-guide" href="budget-map-guide-60s.mp4" aria-expanded="false" aria-controls="guide-video">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.5 14 8 3 14.5Z"/></svg>
+<span>1분 사용법 영상 보기</span></a>
+<video id="guide-video" controls playsinline preload="none" hidden aria-label="2027 정부 예산 지도 읽는 법, 한국어 AI 내레이션과 기능 설명 자막">
+<track kind="captions" src="budget-map-60s-ko.vtt" srclang="ko" label="한국어 내레이션">
+</video>
+
+<section class="first">
+<h2><span class="num">01</span>825조 원은 어디에 쓰일까?</h2>
+<p>첫 화면은 국회가 확정한 2027년 총지출을 64개 부처·기관별로 보여줍니다. 지도 옆 목록은 예산이 큰 순서입니다.</p>
+<figure>
+<button type="button" class="shot" aria-label="2027년 정부 총지출 825조 원을 부처별로 나눈 지도와 금액순 목록 크게 보기" aria-haspopup="dialog"><img src="images/overview.webp" alt="2027년 정부 총지출 825조 원을 부처별로 나눈 지도와 금액순 목록" width="2092" height="1190" fetchpriority="high"></button>
+<figcaption>화면을 누르면 크게 볼 수 있습니다.</figcaption>
+</figure>
+</section>
+
+<section>
+<h2><span class="num">02</span>크기와 색으로 읽기</h2>
+<div class="split">
+<button type="button" class="shot" aria-label="연두색의 고용노동부와 보건복지부, 노란색의 교육부 크게 보기" aria-haspopup="dialog"><img src="images/colors.webp" alt="연두색의 고용노동부와 보건복지부, 노란색의 교육부" width="1200" height="520" loading="lazy"></button>
+<div>
+<p><strong>넓을수록 예산이 큽니다.</strong> 보건복지부는 153.3조 원, 교육부는 112.8조 원입니다.</p>
+<p>첫 화면에서 <strong>같은 색은 비슷한 업무</strong>를 뜻합니다. 보건복지부와 고용노동부는 모두 연두색입니다. 지도 아래 범례에서 연두색은 ‘보건·복지·노동’에 해당합니다.</p>
+<p>굵은 선 안의 흰 글자는 부처명입니다. 검은 글자는 그 안의 부문, 더 가는 선 안의 짙은 색 글자는 하위 사업입니다.</p>
+</div></div>
+</section>
+
+<section>
+<h2><span class="num">03</span>기초연금 예산 찾기</h2>
+<p>아래 목록에서 ‘보건복지부’부터 ‘기초연금 지급’까지 차례로 눌러 보세요. 지도에서 각 영역을 확대하면 이름 아래에 <strong class="money">예산액</strong>이 나타납니다.</p>
+<div class="split interactive" data-picker>
+<div class="choices" role="group" aria-label="기초연금 예산 탐색 단계">
+<button type="button" aria-pressed="true" aria-controls="show-health"><small>부처</small><b>보건복지부</b><span>153.3조 원</span></button>
+<button type="button" aria-pressed="false" aria-controls="show-older"><small>부문</small><b>노인</b><span>32.3조 원</span></button>
+<button type="button" aria-pressed="false" aria-controls="show-living"><small>프로그램</small><b>노인생활안정</b><span>29.4조 원</span></button>
+<button type="button" aria-pressed="false" aria-controls="show-pension"><small>단위사업</small><b>기초연금 지원</b><span>25.8조 원</span></button>
+<button type="button" aria-pressed="false" aria-controls="show-payment"><small>세부사업</small><b>기초연금 지급</b><span>25.8조 원</span></button>
+</div>
+<figure id="show-health">
+<button type="button" class="shot" aria-label="보건복지부 선택 화면 크게 보기" aria-haspopup="dialog"><img src="images/health.webp" alt="보건복지부 선택 화면" width="1464" height="1031" loading="lazy"></button>
+<figcaption><a class="open" href="../#focus=%5B%22%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80%22%5D" target="_blank" rel="noopener">보건복지부 지도 열기<span aria-hidden="true"> ↗</span></a></figcaption>
+</figure>
+<figure id="show-older" hidden>
+<button type="button" class="shot" aria-label="노인 선택 화면 크게 보기" aria-haspopup="dialog"><img src="images/older.webp" alt="노인 선택 화면" width="1464" height="1031" loading="lazy"></button>
+<figcaption><a class="open" href="../#focus=%5B%22%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80%22%2C%22%EB%85%B8%EC%9D%B8%22%5D" target="_blank" rel="noopener">노인 지도 열기<span aria-hidden="true"> ↗</span></a></figcaption>
+</figure>
+<figure id="show-living" hidden>
+<button type="button" class="shot" aria-label="노인생활안정 선택 화면 크게 보기" aria-haspopup="dialog"><img src="images/living.webp" alt="노인생활안정 선택 화면" width="1464" height="1031" loading="lazy"></button>
+<figcaption><a class="open" href="../#focus=%5B%22%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80%22%2C%22%EB%85%B8%EC%9D%B8%22%2C%22%EB%85%B8%EC%9D%B8%EC%83%9D%ED%99%9C%EC%95%88%EC%A0%95%22%5D" target="_blank" rel="noopener">노인생활안정 지도 열기<span aria-hidden="true"> ↗</span></a></figcaption>
+</figure>
+<figure id="show-pension" hidden>
+<button type="button" class="shot" aria-label="기초연금 지원 선택 화면 크게 보기" aria-haspopup="dialog"><img src="images/pension.webp" alt="기초연금 지원 선택 화면" width="1464" height="1031" loading="lazy"></button>
+<figcaption><a class="open" href="../#focus=%5B%22%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80%22%2C%22%EB%85%B8%EC%9D%B8%22%2C%22%EB%85%B8%EC%9D%B8%EC%83%9D%ED%99%9C%EC%95%88%EC%A0%95%22%2C%22%EA%B8%B0%EC%B4%88%EC%97%B0%EA%B8%88%20%EC%A7%80%EC%9B%90%22%5D" target="_blank" rel="noopener">기초연금 지원 지도 열기<span aria-hidden="true"> ↗</span></a></figcaption>
+</figure>
+<figure id="show-payment" hidden>
+<button type="button" class="shot" aria-label="기초연금 지급 선택 화면 크게 보기" aria-haspopup="dialog"><img src="images/payment.webp" alt="기초연금 지급 선택 화면" width="1464" height="1031" loading="lazy"></button>
+<figcaption><a class="open" href="../#focus=%5B%22%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80%22%2C%22%EB%85%B8%EC%9D%B8%22%2C%22%EB%85%B8%EC%9D%B8%EC%83%9D%ED%99%9C%EC%95%88%EC%A0%95%22%2C%22%EA%B8%B0%EC%B4%88%EC%97%B0%EA%B8%88%20%EC%A7%80%EC%9B%90%22%2C%22%EA%B8%B0%EC%B4%88%EC%97%B0%EA%B8%88%20%EC%A7%80%EA%B8%89%22%5D" target="_blank" rel="noopener">기초연금 지급 지도 열기<span aria-hidden="true"> ↗</span></a></figcaption>
+</figure>
+</div>
+<p>‘기초연금 지급’에 편성된 예산은 <strong>25.8조 원</strong>입니다. 위 단계의 금액에 이미 포함돼 있으니 각 단계의 숫자를 더할 필요는 없습니다.</p>
+<p class="note">마우스 휠이나 두 손가락으로 확대하고 드래그해서 이동하세요. 한 단계 돌아가려면 ‘↑ 상위로’나 Esc를, 처음으로 돌아가려면 ‘전체 보기’를 누르세요.</p>
+</section>
+
+<section>
+<h2><span class="num">04</span>농업·농촌 예산은 전체의 몇 퍼센트일까?</h2>
+<div class="split panel">
+<button type="button" class="shot" aria-label="농업·농촌 예산 23.2조 원과 전체 대비 비중 2.8%, 하위 프로그램 목록 크게 보기" aria-haspopup="dialog"><img src="images/farm-info.webp" alt="농업·농촌 예산 23.2조 원과 전체 대비 비중 2.8%, 하위 프로그램 목록" width="584" height="728" loading="lazy"></button>
+<div>
+<p>지도 아래 ‘표시 단계’에서 <strong>부처</strong> 체크를 풀어 보세요. ‘부문’이 첫 단계가 됩니다. 목록에서 <strong>농업·농촌</strong>을 선택하면 여러 부처에 걸친 이 부문의 예산을 한꺼번에 볼 수 있습니다.</p>
+<p>금액 아래 ‘전체의 2.8%’는 총지출 825조 원 중 농업·농촌에 배정된 23.2조 원의 비중입니다. 한 단계 더 들어가면 바로 위 항목에서 차지하는 비중으로 바뀝니다.</p>
+<p>아래에는 26개 프로그램이 금액순으로 나옵니다. 가장 큰 항목은 ‘농가경영안정’입니다.</p>
+<a class="open" href="../#levels=%EB%B6%80%EB%AC%B8%2C%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%2C%EB%8B%A8%EC%9C%84%EC%82%AC%EC%97%85%2C%EC%84%B8%EB%B6%80%EC%82%AC%EC%97%85&amp;focus=%5B%22%EB%86%8D%EC%97%85%C2%B7%EB%86%8D%EC%B4%8C%22%5D" target="_blank" rel="noopener">농업·농촌 선택 화면 열기<span aria-hidden="true"> ↗</span></a>
+</div></div>
+</section>
+
+<section>
+<h2><span class="num">05</span>새버블로 농업·농촌만 펼쳐 보기</h2>
+<p>항목 이름 옆 <strong>새버블</strong>을 눌러 보세요. 농업·농촌 예산 23.2조 원이 새 지도의 전체가 되고, 26개 프로그램이 각각 다른 영역으로 펼쳐집니다.</p>
+<div class="pair">
+<figure><h3>선택했을 때</h3><button type="button" class="shot" aria-label="농업·농촌과 주변 부문이 함께 보이는 지도 크게 보기" aria-haspopup="dialog"><img src="images/farm.webp" alt="농업·농촌과 주변 부문이 함께 보이는 지도" width="1464" height="1096" loading="lazy"></button><figcaption>농업·농촌과 이웃 부문이 함께 보입니다.</figcaption></figure>
+<figure><h3>새버블을 눌렀을 때</h3><button type="button" class="shot" aria-label="농업·농촌만 따로 떼어 프로그램별로 색을 나눈 새버블 크게 보기" aria-haspopup="dialog"><img src="images/farm-root.webp" alt="농업·농촌만 따로 떼어 프로그램별로 색을 나눈 새버블" width="1464" height="1096" loading="lazy"></button><figcaption>이제 프로그램부터 색으로 구분합니다.</figcaption></figure>
+</div>
+<div class="checks"><button type="button" class="shot" aria-label="부문까지 비활성화되고 프로그램부터 선택할 수 있는 표시 단계 크게 보기" aria-haspopup="dialog"><img src="images/farm-checks.webp" alt="부문까지 비활성화되고 프로그램부터 선택할 수 있는 표시 단계" width="969" height="66" loading="lazy"></button></div>
+<p>새 지도에서는 부문까지 체크할 수 없습니다. 새버블의 첫 화면에서 ‘↑ 상위로’를 누르면 이전 지도로 돌아갑니다.</p>
+<a class="open" href="../#levels=%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%2C%EB%8B%A8%EC%9C%84%EC%82%AC%EC%97%85%2C%EC%84%B8%EB%B6%80%EC%82%AC%EC%97%85&amp;bubble=%5B%7B%22fields%22%3A%5B%22%EB%B6%80%EB%AC%B8%22%2C%22%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%22%2C%22%EB%8B%A8%EC%9C%84%EC%82%AC%EC%97%85%22%2C%22%EC%84%B8%EB%B6%80%EC%82%AC%EC%97%85%22%5D%2C%22keys%22%3A%5B%22%EB%86%8D%EC%97%85%C2%B7%EB%86%8D%EC%B4%8C%22%5D%2C%22q%22%3A%22%22%7D%5D" target="_blank" rel="noopener">농업·농촌 새버블 열기<span aria-hidden="true"> ↗</span></a>
+</section>
+
+<section>
+<h2><span class="num">06</span>같은 예산을 다른 기준으로 보기</h2>
+<p>‘표시 단계’에서 체크한 항목 중 가장 왼쪽에 있는 항목이 지도의 첫 단계입니다. 체크를 풀면 그 단계를 건너뛰고 남은 단계로 예산을 다시 묶습니다.</p>
+<div class="split interactive" data-picker>
+<div class="choices" role="group" aria-label="예산을 나누는 첫 단계">
+<button type="button" class="mode" aria-pressed="true" aria-controls="show-ministries"><b>부처</b><span>64개</span><small>어디서 쓰나?</small></button>
+<button type="button" class="mode" aria-pressed="false" aria-controls="show-fields"><b>분야</b><span>16개</span><small>어떤 일에 쓰나?</small></button>
+<button type="button" class="mode" aria-pressed="false" aria-controls="show-sectors"><b>부문</b><span>75개</span><small>분야를 더 잘게 나누면?</small></button>
+</div>
+<figure id="show-ministries"><button type="button" class="shot" aria-label="부처 64개로 나눈 총지출 지도 크게 보기" aria-haspopup="dialog"><img src="images/ministries.webp" alt="부처 64개로 나눈 총지출 지도" width="1464" height="1031" loading="lazy"></button><figcaption><a class="open" href="../" target="_blank" rel="noopener">부처별 지도 열기<span aria-hidden="true"> ↗</span></a></figcaption></figure>
+<figure id="show-fields" hidden><button type="button" class="shot" aria-label="분야 16개로 나눈 총지출 지도 크게 보기" aria-haspopup="dialog"><img src="images/fields.webp" alt="분야 16개로 나눈 총지출 지도" width="1464" height="1096" loading="lazy"></button><figcaption><a class="open" href="../#levels=%EB%B6%84%EC%95%BC%2C%EB%B6%80%EB%AC%B8%2C%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%2C%EB%8B%A8%EC%9C%84%EC%82%AC%EC%97%85%2C%EC%84%B8%EB%B6%80%EC%82%AC%EC%97%85" target="_blank" rel="noopener">분야별 지도 열기<span aria-hidden="true"> ↗</span></a></figcaption></figure>
+<figure id="show-sectors" hidden><button type="button" class="shot" aria-label="부문 75개로 나눈 총지출 지도 크게 보기" aria-haspopup="dialog"><img src="images/sectors.webp" alt="부문 75개로 나눈 총지출 지도" width="1464" height="1096" loading="lazy"></button><figcaption><a class="open" href="../#levels=%EB%B6%80%EB%AC%B8%2C%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%2C%EB%8B%A8%EC%9C%84%EC%82%AC%EC%97%85%2C%EC%84%B8%EB%B6%80%EC%82%AC%EC%97%85" target="_blank" rel="noopener">부문별 지도 열기<span aria-hidden="true"> ↗</span></a></figcaption></figure>
+</div>
+<p>위에서 세 가지 지도를 비교해 보세요. 실제 지도에서 ‘부처’를 끄고 ‘분야’를 켜면 16개 분야가 보입니다. ‘분야’까지 끄면 75개 부문이 보입니다. 어느 쪽이든 총지출은 825조 원입니다.</p>
+</section>
+
+<section>
+<h2><span class="num">07</span>검색어로 예산 좁히기</h2>
+<p>표시 단계에 포함된 이름에서 검색어를 찾습니다. 띄어쓰기는 둘 중 하나라도, 더하기 기호는 같은 경로에 두 단어가 모두 들어가는 항목을 찾을 때 씁니다.</p>
+<div class="searches">
+<figure><h3>AI 인공지능</h3><p>AI 또는 인공지능</p><button type="button" class="shot" aria-label="AI 인공지능 검색 결과 10.5조 원 크게 보기" aria-haspopup="dialog"><img src="images/or.webp" alt="AI 인공지능 검색 결과 10.5조 원" width="584" height="584" loading="lazy"></button><figcaption><a class="open" href="../#q=AI%20%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5" target="_blank" rel="noopener">333개 · 10.5조 원<span aria-hidden="true"> ↗</span></a></figcaption></figure>
+<figure><h3>AI+교육</h3><p>AI와 교육 모두</p><button type="button" class="shot" aria-label="AI+교육 검색 결과 5,018억 원 크게 보기" aria-haspopup="dialog"><img src="images/and.webp" alt="AI+교육 검색 결과 5,018억 원" width="584" height="584" loading="lazy"></button><figcaption><a class="open" href="../#q=AI%2B%EA%B5%90%EC%9C%A1" target="_blank" rel="noopener">10개 · 5,018억 원<span aria-hidden="true"> ↗</span></a></figcaption></figure>
+<figure><h3>세종</h3><p>세종이 들어간 이름</p><button type="button" class="shot" aria-label="세종 검색 결과 7,639억 원 크게 보기" aria-haspopup="dialog"><img src="images/sejong.webp" alt="세종 검색 결과 7,639억 원" width="584" height="612" loading="lazy"></button><figcaption><a class="open" href="../#q=%EC%84%B8%EC%A2%85" target="_blank" rel="noopener">118개 · 7,639억 원<span aria-hidden="true"> ↗</span></a></figcaption></figure>
+</div>
+<p>한 사업이 두 단어에 모두 걸리거나 상위 항목과 하위 사업이 목록에 함께 나와도, <strong>검색 결과 총지출에는 같은 예산이 한 번만</strong> 들어갑니다.</p>
+<p class="note">검색은 이름을 기준으로 합니다. ‘세종’으로 찾으면 ‘대통령세종집무실 건립’은 나오지만, 이름에 ‘세종’이 없는 지역 사업은 빠질 수 있습니다.</p>
+</section>
+
+<section>
+<h2><span class="num">08</span>보고 있는 지도 공유하기</h2>
+<div class="split">
+<button type="button" class="shot" aria-label="AI와 교육이 함께 들어간 항목만 남은 예산 지도 크게 보기" aria-haspopup="dialog"><img src="images/and-map.webp" alt="AI와 교육이 함께 들어간 항목만 남은 예산 지도" width="1464" height="1031" loading="lazy"></button>
+<div>
+<p>예를 들어 ‘AI+교육’을 검색한 뒤 <strong>브라우저 주소를 그대로 복사</strong>해 보내세요. 받는 사람도 같은 검색 결과와 총지출 5,018억 원을 볼 수 있습니다.</p>
+<p>표시 단계, 새버블, 선택한 항목도 주소에 담깁니다. 손으로 옮긴 위치와 확대 배율은 저장되지 않습니다.</p>
+<a class="open" href="../#q=AI%2B%EA%B5%90%EC%9C%A1" target="_blank" rel="noopener">AI+교육 검색 지도 열기<span aria-hidden="true"> ↗</span></a>
+</div>
+</div>
+</section>
+<footer><span>2027년 국회 확정 기준 · <a href="https://www.openfiscaldata.go.kr/op/ko/sd/UOPKOSDA01?odtId=5Y5A50K2L4CW2IRKI2J0F2C8T" target="_blank" rel="noopener">열린재정 세부사업 예산편성현황(총지출)</a></span>
+<a class="open" href="../" target="_blank" rel="noopener">예산 지도 열기<span aria-hidden="true"> ↗</span></a></footer>
+<dialog aria-label="화면 사진 확대"><form method="dialog"><button type="submit" autofocus>닫기 ×</button></form><img alt=""></dialog>
+</main>
+<script type="module">
+const guide=document.querySelector('#budget-guide');
+const watch=guide.querySelector('.play-guide');
+const video=guide.querySelector('#guide-video');
+watch.addEventListener('click',event=>{
+  if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+  event.preventDefault();
+  video.hidden=!video.hidden;
+  watch.setAttribute('aria-expanded',String(!video.hidden));
+  watch.querySelector('span').textContent=video.hidden?'1분 사용법 영상 보기':'영상 접기';
+  if(video.hidden){video.pause();return}
+  if(!video.hasAttribute('src'))video.src=watch.href;
+  video.play().catch(()=>{}); // The native controls also support manual playback.
+  if(video.getBoundingClientRect().bottom>innerHeight)watch.scrollIntoView({block:'start'});
+});
+for(const group of guide.querySelectorAll('[data-picker]')){
+  const choices=group.querySelectorAll('[aria-controls]');
+  for(const choice of choices){
+    choice.addEventListener('click',()=>{
+      for(const button of choices){
+        button.setAttribute('aria-pressed',String(choice===button));
+        document.getElementById(button.getAttribute('aria-controls')).hidden=choice!==button;
+      }
+    });
+  }
+}
+const dialog=guide.querySelector('dialog');
+const enlarged=dialog.querySelector('img');
+for(const button of guide.querySelectorAll('.shot')){
+  button.addEventListener('click',()=>{
+    const shot=button.querySelector('img');
+    enlarged.classList.toggle('compact',shot.naturalWidth<720);
+    enlarged.alt=shot.alt;
+    enlarged.src=shot.src;
+    dialog.showModal();
+    dialog.scrollTo(0,0);
+  });
+}
+dialog.addEventListener('click',event=>{
+  if(event.target===dialog)dialog.close();
+});
+</script>
+</body>
+</html>
