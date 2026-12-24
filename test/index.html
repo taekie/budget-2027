@@ -15,12 +15,12 @@
 #budget-map{width:100%;zoom:1}
 #filters label{color:var(--budget-ink)}
 #checks input{padding:0}
-body:has(#budget-map){display:block;font-family:"Pretendard Variable","Pretendard",sans-serif!important}
+body:has(#budget-map){display:block;font-family:"Pretendard Variable",sans-serif!important}
 #budget-map :is(button,select,input,svg){-webkit-tap-highlight-color:transparent}
 #budget-map :is(button,input,select):focus-visible{outline:2px solid var(--budget-focus);outline-offset:2px}
 #budget-map :is(button,input,select):focus:not(:focus-visible){outline:none}
 
-*{box-sizing:border-box}body{margin:0;color:var(--budget-ink);background:var(--budget-paper);font:14px/1.5 "Pretendard Variable","Pretendard","Apple SD Gothic Neo",sans-serif;letter-spacing:-.025em}
+*{box-sizing:border-box}body{margin:0;color:var(--budget-ink);background:var(--budget-paper);font:14px/1.5 "Pretendard Variable","Apple SD Gothic Neo",sans-serif;letter-spacing:-.025em}
 button,input{font:inherit;color:inherit;letter-spacing:inherit}button{border:0;background:none;cursor:pointer;padding:0}button:hover{color:var(--budget-accent)}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--budget-focus);outline-offset:1px}
 main{max-width:1560px;margin:auto;padding:22px 3.3vw 12px}
 header,nav,.row,.controls,.tools,.item{display:flex;align-items:center}
@@ -49,6 +49,7 @@ nav{margin-top:16px;min-height:52px}
 .budget-figure{display:flex;flex-direction:column;justify-content:center;min-width:0;min-height:0;container-type:inline-size}
 #viewport{position:relative;min-width:0;min-height:0;flex:1;max-height:calc(100cqw * 980 / 1300);overflow:hidden;border-radius:14px}
 #viewport .vb-chart{outline:none;-webkit-tap-highlight-color:transparent;user-select:none;display:block;height:100%!important;max-width:none!important;position:absolute;font-size:16px;touch-action:none}
+#viewport .vb-chart,#viewport .vb-chart text{font-family:"Pretendard Variable",sans-serif}
 #viewport .vb-cell:hover{filter:brightness(.96)}
 #filters{grid-column:1;justify-self:center;display:grid;grid-template-columns:auto auto;gap:12px 16px;align-items:center;padding-top:12px}
 #filters strong{font-size:13px;font-weight:700}
