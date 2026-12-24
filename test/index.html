@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 정부 예산 지도 | 어피니티버블</title>
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAH8klEQVR4AYxWC1SUxxX+5l95piAKPqImWVlEWWoRjcIisqiJNTE2AjGpSaj1QWo1Ei0ag22MxsZD6jEe67M51japYKMowegJGh8IyoJvCYJR3q6KCAGUxwLLTu7MIiCywOz/zdznzP3vP3NnFXTRvAICXD31ujmEDRp94Pde+sCrBKOnPtDspdfxnqAJCeSakIAmrxDdMU+9boM6ODCgi2WkqHMAjJwWwJEVkiKBEMvApgPMjzCUaBV6aJxzMEaWTLEDwzQxRx8Vy6R5CyiwueTOCG0P6dtoptHrviKn3QBzd3Nzgm6iBm9HBmBZzEsSo7SDIdowtRYrPzvUJfwnTBMm0I8egq2LQ7A83A9DPZ4BzevJGPuvRh94ElqtPVpbWwBe+sDtFFqka18nzIsKxvq4MET+UYfgkBHwHjVYYv6CYOlmLM7F/XtFku7clRTmSFHomGHwHzEAEZO88P/Vv8WncwMwuJ8zxcEmazxc90kj6mQAXpMCtJS5RW5k8Nc1MzB+ghoqlVSRSfvj4uqIF9TuUnAh7Vs5du5qqsqlyF/jIUfR0ZtjCgX0r2WhGEbZID5cE6yjTwvIVThTVpGQvfLaryEWEU628NY748FJeSMnA3W1NUS1P2V3i2CxtMhFPCiT7Ror5e7qhOgw2k7EMgWxNFgDYOCv2durEKjTCFm3UKs94O7uDE4LXTx7+AnbH8+nSH6s10A5dtUFaZ/FUPdn6CV48DCdrr+iDh0/Boz115CTnV2Pm1zOOSvcX45Xs1LQ3GSStOgef3+/DukX8s4YN2IgLckURzv+ktLH0mecMPAeOUgMvcKLE4bD0dEOjY31OHJgC5Li47AjbgF+rrgHcQz9NdZ9YmuyUc+7SRXtu3EKBx8uuGeHWoWC7g1C9CMABuTnZhHOo+5RFRjxjDHEn7qJ7tpzHi5SzRTmqZCXp+D69nUUQ69RXFIBRj8XBwfovTRYPlmPJZMmSv/kjCKYzWZJd9UNoZMg5JQtT4VxLneeOP9C2BtcOF+En/Luw9nODglz38XGWb/DnHFjETn+RQxz6wuzheOfydZ60NV8br9yaBUzD4WoAQQ4OdmLoUc8rK7HV//OAGMMH0+fhkGurm0+iqLgvYlBkk/OKLCZBYfHm51xBwqAyXB6ewI2fn6czjrHDF8fTB3pLRfr2E0jmchCiwWUhR87qtroA2m3iKZqYkE/BRQFcV1WPiHviMT9F1FZUYsh9NYrp07pqGqjn8iCobAtCzW1TVi7NwuhKw5hS1I22TOACpBCn8uNNgOi/5yAvyz9Bqs/PIgN645i25ZTSPifAT+kXEd2thFXLhfj9A83oFIUfP76TDjb2/5kbVloAVb/JwvzN53AjI+P4MQlI1gfe/hNDoFojKFCoTg4Y4witcBkakZ1VQOMxirk5tzF2bQCJB28gl1bU/HljrNUvYD3ggIxctBA4W8TIgszfX1lTcjILcNNYw3cBnpg8jtv4U9fxCFkdnirLzMpAHsAaqtmr8OKiDWIemUpZk96Fy/706XkHQTvoT4Y0HcQGKNQya66wUR998+u9AzsPGfdqEPoiIYtfx/zPluLMaEhsLO3R0vrEaXM1yu0BxrFdJoh3vBV+yFIG4pXJ4Th7SnzsXhmDGJ//3f8Y+EObIraRelXYd+ly/j+eq5weQommjjy63jsycqSurEvT8UbKz6AWusj+ceduamplaQMMI4GwTWbm8VgE/1dPRDzxiekZ/g05TiuGe8Q3f5k37mDadt24qfyctg7OWJW9GLo3wyHSvX0/WKqq7c6Ml6hcIZKwdU21oqhW/g854vIKQvRQkV8eVIy7lRbr+PdGQYs3LcfJsrAYPULiPxkNYaP9rU516Ofq6w6jhKxCYsFV/WwQgw9Yor/dAT56FHb2IgPEg9BpPzLjEzpJ1L+5kcxcHXv/jKqraqW9gy8RKGXKRFc5aPeBSBso16NxvMDhqOkqkqm3MHJGa8vXWQz5cKnIx5VV0uW1i6mTQgZgPGBHKSiN93MgAgwxtBv8CBEro2F529G98ZN2jwoNcqRqVBMlxG7KLi827YvD6HvjCPnk6RoDN2CLv37S7o3HR09lOTlCdNmU6NyTclPM1yhCvOg5H4hGhrlgRDKbiGu2tLyQoiCMypwfLe2nZX3iophbpTH8JjRYGhQpAHjRzhFkZZzQrI9dYczE8maQ+PvB0dn557Mn9BfPn7Sylt4siCsAZhbNnGg5bDhAK98KAuj0NlEeo51Ei2VZZtGXSiunT6DW5euAAxFZpXjXlCTAeSfu3Cdga+sb6xj6+M/QmFZPqm6fu5XlaG6thJOLi5Q05XctVW7VHzz8tLbOLh5K04l7BeKJrOZzylOTZU1XQYgpPlnMjdTXt+vqa/G+vhVWLt3JY7SRsstzUa9qU6YSCSmU+C0+7VBE6Co2qucpaUFNRWVuH0zH3mGLGQdTUHytl3YuexDxK+PQ2nuDZqeXeQMvsVnM621mmZsC4Bo5KcZtjdzruXgu0vLCpvEYhsPrMOS7X/AvE0REhduGoQpLh07ic1RS9qwZVE09sSuQeLGzUjZ8zUyvv0ORdk55iaTKdNi4V9YOI8oYPa6glRDvpygtXsiACErScvMKziTGVVX19QPFkynsOMAnkp75DoVjntE01wisbyGdHeJEn9vrpIune7feOL/xi0IMzP43ErNcLx1+pyuMD0zpjAt8xBSU5/6p/oLAAAA//9GB42ZAAAABklEQVQDANZJALQGGkzxAAAAAElFTkSuQmCC">
+<link rel="icon" type="image/svg+xml" sizes="any" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2032%2032%22%3E%3Ctitle%3E2027%20%EC%A0%95%EB%B6%80%20%EC%98%88%EC%82%B0%20%EC%A7%80%EB%8F%84%3C/title%3E%3Cstyle%3Esvg%7B--edge:%23243f39;--welfare:%23bada95;--economy:%2399c4e7;--education:%23e8ce8c;--administration:%23c3b2e6;--defence:%23eeb3aa;--land:%2395dace%7D%3C/style%3E%3Cg%20stroke=%22var(--edge)%22%20stroke-width=%221.9%22%20stroke-linejoin=%22round%22%3E%3Cpath%20fill=%22var(--welfare)%22%20d=%22M1%2016C1%204%203%201%2012%201L16%2010%2011%2017Z%22/%3E%3Cpath%20fill=%22var(--economy)%22%20d=%22M12%201H22L20%209%2016%2010Z%22/%3E%3Cpath%20fill=%22var(--education)%22%20d=%22M22%201C29%201.5%2031%205%2031%2014L24%2017%2020%209Z%22/%3E%3Cpath%20fill=%22var(--administration)%22%20d=%22M1%2016L11%2017%2016%2023%2013%2031C3%2031%201%2028%201%2016Z%22/%3E%3Cpath%20fill=%22var(--defence)%22%20d=%22M11%2017L16%2010%2020%209%2024%2017%2016%2023Z%22/%3E%3Cpath%20fill=%22var(--land)%22%20d=%22M13%2031L16%2023%2024%2017%2031%2014C31%2029%2030%2031%2013%2031Z%22/%3E%3C/g%3E%3C/svg%3E">
+<meta name="description" content="2027년 국회 확정예산의 총지출을 부처별로 비교하고, 지도를 확대해 세부사업과 예산을 살펴보세요.">
+<style>
+:root{--budget-paper:#f8f8f4;--budget-ink:#202923;--budget-panel:#fff;--budget-focus:#18796d;--budget-accent:#20675a;--budget-number:#981925;--budget-line:#dadfd7;--budget-muted:#596961;--budget-hairline:#eff1ee;--budget-hover:#f2f6f3;--budget-soft:#f5f7f4;--budget-secondary:#52655c;--budget-quiet:#69746e;--budget-label:#35766b;--budget-check:#266354;--budget-separator:#89968e;}
+.nb-container:has(#budget-map){display:block;width:100%;max-width:none;margin:0;padding:0}
+#budget-map{width:100%;zoom:1}
+#filters label{color:var(--budget-ink)}
+#checks input{padding:0}
+body:has(#budget-map){display:block;font-family:"Pretendard Variable","Pretendard",sans-serif!important}
+#budget-map :is(button,select,input,svg){-webkit-tap-highlight-color:transparent}
+#budget-map :is(button,input,select):focus-visible{outline:2px solid var(--budget-focus);outline-offset:2px}
+#budget-map :is(button,input,select):focus:not(:focus-visible){outline:none}
+
+*{box-sizing:border-box}body{margin:0;color:var(--budget-ink);background:var(--budget-paper);font:14px/1.5 "Pretendard Variable","Pretendard","Apple SD Gothic Neo",sans-serif;letter-spacing:-.025em}
+button,input{font:inherit;color:inherit;letter-spacing:inherit}button{border:0;background:none;cursor:pointer;padding:0}button:hover{color:var(--budget-accent)}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--budget-focus);outline-offset:1px}
+main{max-width:1560px;margin:auto;padding:22px 3.3vw 12px}
+header,nav,.row,.controls,.tools,.item{display:flex;align-items:center}
+header,nav,.row,.tools{justify-content:space-between;gap:12px}
+.eyebrow{color:var(--budget-label);letter-spacing:.14em;font:700 11px/1.5 system-ui}
+h1{margin:2px 0 0;font-size:clamp(25px,2.35vw,36px);line-height:1.35;letter-spacing:-.055em}
+#map-settings{position:relative;flex:none;align-self:center}
+#options-button{display:grid;place-items:center;width:38px;height:38px;color:var(--budget-secondary);border:0;background:none}
+#options-button:hover,#options-button[aria-expanded=true]{color:var(--budget-accent)}
+#shape-controls{position:absolute;right:0;top:calc(100% + 8px);z-index:10;width:min(278px,calc(100vw - 32px));padding:16px;background:var(--budget-panel);border:1px solid var(--budget-line);border-radius:14px;box-shadow:0 6px 24px color-mix(in srgb,var(--budget-ink) 12%,transparent);font-size:14px}
+#shape-controls[hidden]{display:none}
+#shape-controls label{display:flex;align-items:center;justify-content:space-between;font-weight:600;color:var(--budget-ink)}
+#palette{width:142px}
+#round-control{margin-top:14px;padding-top:13px;border-top:1px solid var(--budget-hairline)}
+#round-value{font-variant-numeric:tabular-nums;color:var(--budget-accent)}
+#outer-round{display:block;width:100%;height:22px;margin:5px 0 0;accent-color:var(--budget-check);cursor:pointer;padding:0;border:none}
+.round-ends{display:flex;justify-content:space-between;font-size:12px;color:var(--budget-muted)}
+#viewport .vb-label-value{fill:var(--budget-number);font-weight:600;stroke:none}
+nav{margin-top:16px;min-height:52px}
+#crumbs{min-width:0;overflow-wrap:anywhere;display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:7px 0}
+#crumbs button{font-weight:600;overflow-wrap:anywhere}#crumbs button:last-child{color:var(--budget-accent)}#crumbs span{color:var(--budget-separator)}
+.controls{flex:none;gap:4px}.controls button{border:1px solid var(--budget-line);border-radius:7px;background:var(--budget-panel);height:30px;min-width:32px;font-size:19px;line-height:1}
+.controls #home{font-size:13px;padding:0 10px;margin-left:6px}
+#stage{font-size:13px;font-weight:600;color:var(--budget-accent);margin-right:9px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) clamp(292px,23vw,360px);gap:14px 22px;grid-template-rows:clamp(490px,calc(100dvh - 267px),900px) auto}
+.budget-figure{display:flex;flex-direction:column;justify-content:center;min-width:0;min-height:0;container-type:inline-size}
+#viewport{position:relative;min-width:0;min-height:0;flex:1;max-height:calc(100cqw * 980 / 1300);overflow:hidden;border-radius:14px}
+#viewport .vb-chart{outline:none;-webkit-tap-highlight-color:transparent;user-select:none;display:block;height:100%!important;max-width:none!important;position:absolute;font-size:16px;touch-action:none}
+#viewport .vb-cell:hover{filter:brightness(.96)}
+#filters{grid-column:1;justify-self:center;display:grid;grid-template-columns:auto auto;gap:12px 16px;align-items:center;padding-top:12px}
+#filters strong{font-size:13px;font-weight:700}
+#checks{display:flex;align-items:center;flex-wrap:wrap;gap:7px 17px}
+#filters label{display:inline-flex;align-items:center;gap:5px;cursor:pointer;font-size:14px}
+#checks input{accent-color:var(--budget-check);width:16px;height:16px;margin:0}
+.grid[aria-busy=true] :is(#viewport,#list){opacity:.45}
+#viewport[data-empty]{display:grid;place-items:center;color:var(--budget-muted);text-align:center}
+#viewport[data-empty]::before{content:attr(data-empty)}
+#clear-query{font-size:13px;font-weight:600;color:var(--budget-accent);padding:4px 0}
+#query::-webkit-search-cancel-button{display:none}
+#status{font-size:13px;color:var(--budget-accent);font-weight:600}
+#status:not(:empty){padding:5px 0}
+@media(max-width:900px){
+ #filters{gap:10px 12px}
+ #checks{gap:6px 11px}
+ #filters label{font-size:13px}
+}
+@media(max-width:600px){#checks{display:grid;grid-template-columns:repeat(3,auto)}}
+@media(max-width:345px){#checks{grid-template-columns:repeat(2,auto)}}
+select{font:inherit;color:inherit;background:var(--budget-panel);border:1px solid var(--budget-line);border-radius:6px;padding:4px}
+
+aside{display:flex;flex-direction:column;border:1px solid var(--budget-line);border-radius:15px;background:var(--budget-panel);overflow:hidden}
+.summary{padding:18px 19px 12px}.muted,footer,.meta{color:var(--budget-quiet);font-size:13px}
+#title{font-size:17px;font-weight:700;word-break:keep-all;overflow-wrap:anywhere}
+#total{font-size:26px;letter-spacing:-.045em;font-weight:700;font-variant-numeric:tabular-nums;margin:3px 0}
+#info{font-size:13px;color:var(--budget-secondary)}
+#query{display:block;margin-top:14px;width:100%;background:var(--budget-soft);border:1px solid var(--budget-line);border-radius:8px;padding:9px 11px;font-size:14px}
+#budget-map #query:focus{outline:none;box-shadow:none;border-color:var(--budget-focus)}
+.tools{padding:0 19px 10px;color:var(--budget-muted);font-size:13px}
+#list{overflow:auto;flex:1;padding:0 10px 10px;scrollbar-width:thin}
+.item{gap:9px;width:100%;text-align:left;padding:10px 9px 11px;line-height:1.35}
+.item:hover,.item.hot{background:var(--budget-hover);border-radius:6px}
+.dot{width:11px;height:11px;border-radius:3px;flex:none}
+.name{flex:1;overflow-wrap:anywhere;font-weight:600}
+.name small{display:block;color:var(--budget-quiet);font-weight:400;font-size:11px;margin-top:4px}
+.money{font-size:13px;font-variant-numeric:tabular-nums;flex:none}
+.detail{padding:16px 10px;word-break:keep-all;overflow-wrap:anywhere}
+footer{display:flex;justify-content:flex-end;padding:13px 1px 0;font-size:12px}
+.summary .row{flex-wrap:wrap;gap:6px 12px}
+#title-wrap{display:flex;align-items:center;gap:10px;min-width:0;flex:1 1 145px}
+#checks label:has(input:disabled:not(:checked)){color:var(--budget-muted);opacity:.62;cursor:default}
+#info #new-bubble{margin-left:8px}
+#new-bubble,#back{color:var(--budget-accent);flex:none;font-weight:600;font-size:13px}
+@media(max-width:820px){
+ main{padding:16px}nav{align-items:stretch;flex-direction:column;gap:8px}nav{padding:6px 0 10px;margin-top:9px;gap:0}
+ .grid{grid-template-columns:1fr;grid-template-rows:auto auto 445px}
+ #viewport{flex:none;height:clamp(270px,76vw,520px)}
+ #crumbs{font-size:13px;gap:6px}.controls{justify-content:flex-end}#stage{margin-right:auto;font-size:12px}input{font-size:16px}footer{display:block}footer span{display:block;margin:4px 0}
+}
+#budget-map footer a{color:inherit;text-underline-offset:3px}
+#budget-map footer a:focus-visible{outline:2px solid var(--budget-focus)}
+#source-year{display:inline}
+@media(max-width:365px){h1{font-size:21px}#budget-map header{gap:6px}}
+#work-key:not([hidden]){display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:7px 18px;color:var(--budget-secondary);font-size:13px;font-weight:500;padding:11px 0 2px}
+#work-key strong{color:var(--budget-ink)}
+#work-key .swatches{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 16px}
+#work-key .category{display:inline-flex;gap:6px;align-items:center;white-space:nowrap}
+#work-key .dot{width:12px;height:12px}
+@media(min-width:821px){
+ .grid:has(#work-key:not([hidden])){grid-template-rows:clamp(523px,calc(100dvh - 267px),933px) auto}
+ .grid>aside{grid-column:2;grid-row:1}
+}
+@container (max-width:700px){
+ #work-key:not([hidden]){gap:6px 12px;font-size:12px}
+ #work-key .swatches{gap:6px 10px}
+}
+@container (max-width:600px){
+ #work-key:not([hidden]){gap:8px;font-size:12px;padding:8px 0 2px}
+ #work-key .swatches:has(.category:nth-child(3)){display:grid;grid-template-columns:repeat(3,auto);gap:5px 12px}
+ #work-key .category{gap:4px}
+ #work-key .dot{width:10px;height:10px}
+}
+@container (max-width:333px){#work-key .swatches:has(.category:nth-child(3)){grid-template-columns:repeat(2,auto)}}
+</style>
+</head>
+<body>
+<main id="budget-map" inert>
+<header>
+<div><div class="eyebrow">VORONOI BUBBLE</div><h1>2027 정부 예산 지도</h1></div>
+<div id="map-settings">
+<button id="options-button" type="button" aria-label="지도 옵션" aria-expanded="false" aria-controls="shape-controls">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round">
+<path d="M9.9 2h4.2l.55 2.6 1.95 1.12 2.54-.8 2.1 3.64-1.97 1.8v3.28l1.97 1.8-2.1 3.64-2.54-.8-1.95 1.12-.55 2.6H9.9l-.55-2.6-1.95-1.12-2.54.8-2.1-3.64 1.97-1.8v-3.28l-1.97-1.8 2.1-3.64 2.54.8L9.35 4.6Z"/>
+<circle cx="12" cy="12" r="3.35"/></svg>
+</button>
+<div id="shape-controls" role="group" aria-label="지도 옵션" hidden>
+<label>컬러맵 <select id="palette">
+<option value="editorial">보고서</option><option value="pastel">기본 파스텔</option>
+<option value="forest">숲</option><option value="coastal">해안</option><option value="clay">선셋</option><option value="lavender">라벤더</option>
+<option value="starryNight">별이 빛나는 밤</option><option value="waterLilies">수련</option><option value="wave">큰 파도</option><option value="kiss">키스</option><option value="sunrise">인상·해돋이</option>
+</select></label>
+<div id="round-control">
+<label for="outer-round">라운드 <output id="round-value" for="outer-round">50</output></label>
+<input id="outer-round" type="range" min="0" max="100" step="1" value="50" aria-label="라운드">
+<div class="round-ends"><span>직사각형</span><span>타원</span></div>
+</div>
+</div>
+</div>
+</header>
+<div role="status" id="status">예산 지도를 불러오는 중입니다.</div>
+<nav><div id="crumbs"></div><div class="controls"><span id="stage"></span><button id="minus" aria-label="축소">−</button><button id="plus" aria-label="확대">+</button><button id="home">전체 보기</button></div></nav>
+<div class="grid">
+<div class="budget-figure">
+<div id="viewport"></div>
+<div id="work-key" role="group" aria-label="부처 업무별 색상" hidden>
+<strong>부처 업무</strong><div class="swatches"></div>
+</div>
+</div>
+<div id="filters">
+<strong id="filter-title">표시 단계</strong>
+<div id="checks" role="group" aria-labelledby="filter-title"></div>
+</div>
+<aside>
+<div class="summary">
+<div class="row">
+<div id="title-wrap"><div id="title"></div><button type="button" id="new-bubble" hidden>새버블</button></div>
+<button id="back" hidden>↑ 상위로</button>
+</div>
+<div id="total"></div><div id="info"></div>
+<input type="search" id="query" placeholder="AI 인공지능(OR) / AI+교육(AND)" aria-label="선택한 단계에서 검색" aria-description="띄어쓰기는 하나 이상, 더하기 기호는 모두 포함합니다.">
+</div>
+<div class="tools"><span id="heading" aria-live="polite"></span><span id="order">금액순</span><button id="clear-query" type="button" hidden>검색 해제</button></div>
+<div id="list"></div>
+</aside>
+</div>
+<footer><span><a href="https://www.openfiscaldata.go.kr/op/ko/sd/UOPKOSDA01?odtId=5Y5A50K2L4CW2IRKI2J0F2C8T" target="_blank" rel="noopener">열린재정 세부사업 예산편성현황(총지출)</a> · <span id="source-year">2027년 국회 확정 기준</span></span></footer>
+</main>
+<script type="module">
+// The immutable files contain only approved spending. Verify both hosts against
+// the same manifest before loading the renderer, worker or data.
+const assets={
+  budget:["budget.eea6fe261b4c.json.gz", "sha384-7qb+JhtMGrdypJ98NmeerXdecANPi7Z2L0BsJ2O79PsqockFOfZ28qJmRlgbwUXm"],
+  overview:["overview.b9599683175d.json.gz", "sha384-uVmWgxddBSY7NlQn+DHeonhvtgytkjG3nVp2NJn1GNneknu1+SKt3SYiokJJVfpK"],
+  detail:["detail.edcaec9362d3.json.gz", "sha384-7crsk2LTO3eiRE7748LiaVQGGpNhjEsGnkjp2u+Cyi0SwSzQiGyp3FgdIC44IJWP"],
+  positions:["positions.8c5357eb6417.json.gz", "sha384-jFNX62QXqgoXDL7qXFfU1joxYOqKMRQ+Sr1sTUHe6DBRb8+JM+Zr4vM18cAvCpZv"],
+  renderer:["renderer.b7216a372a19.js", "sha384-tyFqNyoZkJOKIWq/OpWJwkulqsHdLSsKAGREzcaQy6MjsJxx/4AHXDbNrxpszIgO"],
+  layout:["layout.ad5ee517d9bd.js", "sha384-rV7lF9m9w+FDfVbpNJF3btV70Xtroi1fpTd5MA9dWNYo2djc5iOaPTg5ZRqJVA7V"]
+};
+const pages='https://taekie.github.io/budget-2027/assets/';
+const cdn='https://cdn.jsdelivr.net/gh/taekie/budget-2027@808e590996b009a1a1b36af5393241126abbd3ae/assets/';
+const hosts=location.origin===new URL(pages).origin ? [pages,cdn] : [cdn,pages];
+const requests=new Map();
+async function fetchAsset(name){
+  const [file,integrity]=assets[name];
+  for(const host of hosts){
+    const abort=new AbortController();
+    const timer=setTimeout(()=>abort.abort(),12000);
+    try{
+      const res=await fetch(host+file,{integrity,signal:abort.signal,cache:'force-cache',credentials:'omit'});
+      if(!res.ok)throw new Error(file+' '+res.status);
+      if(file.endsWith('.gz')){
+        return await new Response(res.body.pipeThrough(new DecompressionStream('gzip'))).json();
+      }
+      return new Blob([await res.arrayBuffer()],{type:'text/javascript'});
+    }catch(error){
+      if(host===hosts.at(-1))throw error;
+    }finally{clearTimeout(timer)}
+  }
+}
+function asset(name){
+  if(!requests.has(name)){
+    requests.set(name,fetchAsset(name).catch(error=>{requests.delete(name);throw error}));
+  }
+  return requests.get(name);
+}
+async function loadRenderer(){
+  const url=URL.createObjectURL(await asset('renderer'));
+  try{return (await import(url)).default}
+  finally{URL.revokeObjectURL(url)}
+}
+async function start(){
+  // Fetch known first-view geometry alongside the rows, never for filtered links.
+  if(!location.hash)asset('overview').catch(()=>{});
+  const [data,{VoronoiBubble,VoronoiBubbleHelpers}]=await Promise.all([asset('budget'),loadRenderer()]);
+const $ = s => document.querySelector(s);
+const names = data.fields;
+const roundInput=$('#outer-round');
+const settings=$('#map-settings'), optionsButton=$('#options-button'), optionsPanel=$('#shape-controls');
+function setOptionsOpen(open){
+  optionsButton.setAttribute('aria-expanded',String(open));
+  optionsPanel.hidden=!open;
+}
+optionsButton.onclick=()=>setOptionsOpen(optionsPanel.hidden);
+function closeOutside(event){
+  if(!optionsPanel.hidden && !settings.contains(event.target))setOptionsOpen(false);
+}
+document.addEventListener('pointerdown',closeOutside);
+document.addEventListener('focusin',closeOutside);
+function displayRound(){
+  $('#round-value').value=roundInput.value;
+  const value=roundInput.valueAsNumber;
+  const description={0:'직사각형',50:'서퀴클',100:'타원'}[value];
+  roundInput.setAttribute('aria-valuetext',description ? value+' · '+description : String(value));
+}
+function restoreRound(value){
+  roundInput.value=value;
+  displayRound();
+}
+const chart = new VoronoiBubble();
+const palette=$('#palette');
+// Use the same report swatches for the legend, list and map in both plans.
+const groups=data.agencyGroups;
+const groupByAgency=new Map(groups.flatMap(g=>g.agencies.map(key=>[key,g])));
+const legend=$('#work-key');
+function workColors(chosen){
+  const colors=VoronoiBubble.PALETTES[palette.value];
+  const groupColors=chosen[0]==='부처'
+    ? Array.from(groupByAgency,([key,g])=>({key,color:colors[g.swatch]})) : [];
+  return {colors,groupColors};
+}
+function showWorkKey(){
+  const box=legend.querySelector('.swatches');
+  box.replaceChildren();
+  legend.hidden=!view || levels[1]!=='부처';
+  if(legend.hidden)return;
+  const visible=new Set(view.root.children.map(n=>groupByAgency.get(n.data.key)));
+  for(const group of groups){
+    if(!visible.has(group))continue;
+    const item=document.createElement('span'), dot=document.createElement('span');
+    item.className='category';
+    dot.className='dot';
+    dot.style.backgroundColor=chart.params.colors[group.swatch];
+    item.append(dot,group.name);
+    box.append(item);
+  }
+}
+const rows=data.rows.map(values=>Object.fromEntries([
+  ...names.map((name,i)=>[name,values[i]]),['size',values.at(-1)]
+]));
+// Older shared URLs can still open an agency. Back clears that scope.
+let linkedAgency='';
+const query=$('#query'), clearQuery=$('#clear-query');
+let levels, agency, polygons, pendingLayout, svg, activeQuery='', searchTimer;
+const resultTitle=()=> '‘'+activeQuery+'’ 검색 결과';
+const filteredTitle='검색 결과 총지출';
+const normalize=value=>value.trim().normalize('NFC').toLowerCase();
+// Whitespace separates alternatives. A plus binds more tightly, including
+// when surrounded by spaces. All words must occur on the same selected path.
+function searchClauses(text){
+  return normalize(text).replace(/\s*\+\s*/gu,'+').split(/\s+/u)
+    .map(part=>part.split('+').filter(Boolean)).filter(words=>words.length);
+}
+function matchesPath(keys,clauses,listing=false){
+  const path=keys.map(normalize);
+  // List a matching node only if its own name contributes to a complete
+  // clause. Matching ancestors alone must not add every descendant.
+  return clauses.some(words=>
+    (!listing || words.some(word=>path.at(-1).includes(word))) &&
+    words.every(word=>path.some(name=>name.includes(word)))
+  );
+}
+function layout(root) {
+  root.data.key=bubbleName() || (activeQuery ? resultTitle() : agency||'전체');
+  root.eachBefore((n,i) => {
+    const p=polygons[i];
+    n.polygon=p ? Array.from({length:p.length/2},(_,j)=>[p[2*j],p[2*j+1]]) : n.parent.polygon;
+  });
+}
+// Source amounts are in thousands of won. Promote rounded unit boundaries.
+const decimal = new Intl.NumberFormat('ko-KR',{maximumFractionDigits:1});
+const integer = new Intl.NumberFormat('ko-KR',{maximumFractionDigits:0});
+function displayNumber(value){
+  return (Math.abs(value)<1000 ? decimal : integer).format(value);
+}
+function mapMoney(v) {
+  if(v>=1e9-50000) return displayNumber(v/1e9)+'조 원';
+  if(v>=1e5-50) return displayNumber(v/1e5)+'억 원';
+  if(v>=1000) return displayNumber(v/1000)+'백만 원';
+  if(v>=10) return displayNumber(v/10)+'만 원';
+  return displayNumber(v*1000)+'원';
+}
+const basisText='국회 확정 기준';
+const share = (n,p) => n.value/p.value<.001?'0.1% 미만':displayNumber(100*n.value/p.value)+'%';
+const inputs = names.map(field => {
+  const label = document.createElement('label'), input = document.createElement('input');
+  input.type='checkbox'; input.checked = data.defaultFields.includes(field); input.value=field;
+  label.append(input,field); $('#checks').append(label);
+  return input;
+});
+// Each frame remembers which fields were checked,
+// the exact selected path, and the search that determined its amount.
+let frames=[], renderedFrames=frames;
+const bubbleName=()=>frames.at(-1)?.keys.at(-1);
+const lastField=frame=>frame.fields[frame.keys.length-1];
+const remainingFields=()=>names.slice(frames.length ? names.indexOf(lastField(frames.at(-1)))+1 : 0);
+function setFields(requested){
+  const available=remainingFields();
+  const chosen=available.filter(field=>requested.includes(field));
+  for(const i of inputs)i.checked=(chosen.length ? chosen : available).includes(i.value);
+}
+function updateChecks(){
+  const chosen=inputs.filter(i=>i.checked).map(i=>i.value);
+  const available=remainingFields();
+  for(const i of inputs)i.disabled=!available.includes(i.value) || (chosen.length===1 && i.checked);
+  return chosen;
+}
+function filterRows(source,fields,text,keys=[]){
+  const clauses=searchClauses(text);
+  if(!keys.length && !clauses.length)return source;
+  return source.filter(row=>keys.every((key,j)=>row[fields[j]]===key) &&
+    (!clauses.length || matchesPath(fields.map(field=>row[field]),clauses)));
+}
+function scopedRows(filter){
+  let source=filter ? rows.filter(r=>r.부처===filter) : rows;
+  for(const frame of frames)source=filterRows(source,frame.fields,frame.q,frame.keys);
+  return source;
+}
+function restoreFrames(value){
+  frames=[];
+  if(!value)return;
+  try{
+    const saved=JSON.parse(value);
+    if(!Array.isArray(saved) || saved.length>=names.length)return;
+    for(const frame of saved){
+      const {fields,keys,q}=frame;
+      const available=remainingFields();
+      if(!Array.isArray(fields) || fields.length>available.length ||
+         !fields.every((field,j)=>available.includes(field) && (!j || names.indexOf(field)>names.indexOf(fields[j-1]))) ||
+         !Array.isArray(keys) || !keys.length || keys.length>fields.length ||
+         !keys.every(key=>typeof key==='string') || typeof q!=='string' ||
+         lastField(frame)===names.at(-1))throw new Error('Invalid bubble path');
+      frames.push({fields,keys,q});
+    }
+    if(!scopedRows(linkedAgency).length)frames=[];
+  }catch{frames=[]}
+}
+let view, selected, currentLevel;
+const newBubble=$('#new-bubble');
+newBubble.onclick=()=>{
+  if(!view || pendingLayout || searchTimer || !selected?.parent || levels[selected.depth]===names.at(-1))return;
+  const fields=levels.slice(1), keys=view.path(selected).slice(1).map(n=>n.data.key);
+  frames=[...frames,{fields,keys,q:activeQuery}];
+  query.value='';
+  setFields(fields);
+  regroup({reset:true});
+};
+function leaveBubble(index){
+  const previous=frames[index];
+  frames=frames.slice(0,index);
+  query.value=previous.q;
+  setFields(previous.fields);
+  regroup({reset:true});
+}
+
+function sync({view:controller,selected:n,level}) {
+  const refresh = selected!==n || currentLevel!==level || !view;
+  view=controller; selected=n; currentLevel=level;
+  $('#stage').textContent=levels[level]+' · '+(view.depths.indexOf(level)+1)+' / '+view.depths.length;
+  if(refresh) panel();
+}
+function choose(n) {
+  view.focus(n);
+  if (n===selected) panel();
+}
+function back(){
+  if(frames.length && (!view || selected===view.root))return leaveBubble(frames.length-1);
+  if(linkedAgency && (!view || selected===view.root)){
+    linkedAgency='';
+    inputs.find(i=>i.value==='부처').checked=true;
+    return regroup({reset:true});
+  }
+  if(view)choose(view.path(selected).at(-2) ?? view.root);
+}
+function panel() {
+  const crumbs=$('#crumbs');crumbs.replaceChildren();
+  frames.forEach((frame,index)=>{
+    const button=document.createElement('button');
+    button.textContent=index ? frames[index-1].keys.at(-1) : agency||'전체';
+    button.onclick=()=>leaveBubble(index);
+    const sep=document.createElement('span');sep.textContent='›';
+    crumbs.append(button,sep);
+  });
+  for(const n of view.path(selected)){
+    if(n.parent){const sep=document.createElement('span');sep.textContent='›';crumbs.append(sep)}
+    const button=document.createElement('button');button.textContent=n.data.key;button.setAttribute('aria-label',levels[n.depth]+' '+n.data.key);
+    button.onclick=()=>choose(n);crumbs.append(button);
+  }
+  $('#back').hidden=selected===view.root && !frames.length && !agency;
+  newBubble.hidden=!selected.parent || levels[selected.depth]===names.at(-1);
+  newBubble.setAttribute('aria-label',selected.data.key+' 새버블');
+  // The list can contain a matching parent and its children. The root
+  // counts each filtered budget row once and stays fixed while exploring.
+  const summary=activeQuery ? view.root : selected;
+  $('#title').textContent=activeQuery ? filteredTitle :
+    selected===view.root ? bubbleName()||agency||'총지출' : selected.data.key;
+  $('#total').textContent=mapMoney(summary.value);
+  $('#total').setAttribute('aria-label',(summary.value*1000).toLocaleString('ko')+'원');
+  const parent=view.path(selected).at(-2);
+  if(activeQuery && parent){
+    $('#info').textContent=selected.data.key+' · '+mapMoney(selected.value);
+    $('#info').append(newBubble);
+  }else{
+    $('#title-wrap').append(newBubble);
+    $('#info').textContent=parent ? levels[selected.depth]+' · '+parent.data.key+'의 '+share(selected,parent) :
+      basisText+' · '+levels[view.depths[0]]+' '+view.children(view.root).length.toLocaleString('ko')+'개';
+  }
+  list();
+}
+function list() {
+  const q=activeQuery, clauses=searchClauses(q), box=$('#list');
+  box.replaceChildren();box.scrollTop=0;
+  const items=q?chart.allNodes.filter(n=>view.depths.includes(n.depth) &&
+    matchesPath(view.path(n).slice(1).map(d=>d.data.key),clauses,true))
+    .sort((a,b)=>b.value-a.value):view.children(selected);
+  $('#heading').textContent=q?'검색 결과 '+items.length.toLocaleString('ko')+'개':
+    items.length?levels[items[0].depth]+' '+items.length.toLocaleString('ko')+'개':levels[selected.depth]+' 금액';
+  $('#order').hidden=!!q || !items.length;
+  if(!items.length){
+    const detail=document.createElement('div');detail.className='detail';
+    detail.textContent=q?'선택한 단계에 일치하는 이름이 없습니다.':mapMoney(selected.value)+' · '+basisText;
+    box.append(detail);return;
+  }
+  let count=0;
+  function append(){
+    for(const n of items.slice(count,count+100)){
+      const el=document.createElement('button');el.className='item';
+      el.innerHTML='<span class="dot"></span><span class="name"></span><span class="money"></span>';
+      el.firstChild.style.background=n.color;el.children[1].textContent=n.data.key;el.lastChild.textContent=mapMoney(n.value);
+      el.lastChild.setAttribute('aria-label',(n.value*1000).toLocaleString('ko')+'원');
+      if(q){
+        const small=document.createElement('small');
+        small.textContent=view.path(n).slice(1,-1).map(d=>d.data.key).concat(levels[n.depth]).join(' › ');
+        el.children[1].append(small);
+      }
+      if(levels[1]==='부처'){
+        const group=groupByAgency.get(n.ancestors().at(-2).data.key);
+        el.setAttribute('aria-description',group.name);
+      }
+      el.onclick=()=>choose(n);
+      el.onpointerenter=()=>{chart.svg.selectAll('.vb-cell').filter(d=>d.source===n).style('filter','brightness(.88)')};
+      el.onpointerleave=()=>chart.svg.selectAll('.vb-cell').style('filter',null);
+      box.append(el);
+    }
+    count+=100;
+    if(count<items.length){
+      const more=document.createElement('button');more.className='item';more.textContent='다음 항목 더 보기';
+      more.onclick=()=>{more.remove();append()};box.append(more);
+    }
+  }
+  append();
+}
+function busy(value,message=''){
+  $('.grid').setAttribute('aria-busy',value);
+  // Keep the search field editable while the worker redraws the map.
+  $('#viewport').inert=$('#list').inert=$('#back').inert=newBubble.inert=value;
+  $('nav').inert=value || !view;
+  $('#status').textContent=message;
+}
+function cancelLayout(){
+  clearTimeout(searchTimer);
+  searchTimer=null;
+  pendingLayout?.worker?.terminate();
+  pendingLayout=null;
+}
+function emptyResults(){
+  view?.destroy();
+  svg?.remove();
+  svg=view=selected=null;
+  showWorkKey();
+  $('#viewport').dataset.empty='검색어와 일치하는 항목이 없습니다.';
+  $('#crumbs').textContent=resultTitle();
+  $('#stage').textContent='';
+  newBubble.hidden=true;
+  $('#back').hidden=!frames.length && !agency;
+  $('#title').textContent=filteredTitle;
+  $('#total').textContent='0원';
+  $('#total').removeAttribute('aria-label');
+  $('#info').textContent=basisText+' · '+(bubbleName()||agency||'전체 부처·기관');
+  $('#heading').textContent='검색 결과 0개';
+  $('#order').hidden=true;
+  $('#list').replaceChildren();
+  busy(false);
+}
+async function regroup({reset=false}={}){
+  cancelLayout();
+  const chosen=updateChecks();
+  syncLink();
+  const outerRound=roundInput.valueAsNumber;
+  const filter=linkedAgency;
+  const text=query.value.trim(), term=normalize(text);
+  clearQuery.hidden=!term;
+  const source=filterRows(scopedRows(filter),chosen,text);
+  const show=vertices=>{
+    polygons=vertices;
+    levels=['전체',...chosen];
+    const reuse=!reset && view && !activeQuery && !term && renderedFrames===frames &&
+      agency===filter && chart.params.outerRound===outerRound;
+    renderedFrames=frames;
+    agency=filter;
+    activeQuery=text;
+    if(!source.length)return emptyResults();
+    delete $('#viewport').dataset.empty;
+    const colors=workColors(chosen);
+    if(reuse){
+      Object.assign(chart.params,colors);
+      view.setVisibleLevels(chosen);
+    }else{
+      const next=chart.render(source,{
+        width:1300,height:980,outerRound,levels:names,...colors,colorVariation:'subtle',showGroupLabel:true,showPercent:false,
+        groupLabelScale:1.48,subgroupLabelScale:.98,pebbleRound:24,pebbleRoundMode:'bounded',pebbleWidth:5,
+        semanticZoom:{layout,onChange:sync,visibleLevels:chosen,mode:'split',minLabelValueScale:1.5,formatLabelValue:n=>mapMoney(n.value)}
+      });
+      next.setAttribute('role','img');
+      next.setAttribute('aria-label','예산 지도. 클릭해서 확대하거나 목록으로 탐색하세요.');
+      svg?.remove();
+      svg=next;
+      $('#viewport').prepend(svg);
+      // The first Korean font subsets can arrive after the SVG was measured.
+      // Refit the overview once with final glyph widths, never during a gesture.
+      if(document.fonts?.status==='loading'){
+        document.fonts.ready.then(()=>{
+          if(svg!==next || !view || view.transform.k!==1 || view.drawn.k!==1)return;
+          view.labelFrame=null;
+          view.draw();
+        });
+      }
+    }
+    showWorkKey();
+    busy(false);
+  };
+  if(!source.length)return show(null);
+  const fullMap=!frames.length && !term && !filter && outerRound===data.outerRound;
+  const preset=fullMap && (chosen.join('|')===data.defaultFields.join('|') ? 'overview' :
+    chosen.length===1 && chosen[0]===names.at(-1) ? 'detail' : null);
+  if(term)$('#heading').textContent='검색 중…';
+  busy(true,term ? '' : preset ? '예산 지도를 불러오는 중입니다.' :
+    chosen.join(' › ')+' 기준으로 예산을 합산하고 지도를 다시 그리는 중입니다.');
+  // A search or filter change can supersede a network request or running worker.
+  const job=pendingLayout={};
+  const finish=(vertices,error)=>{
+    if(pendingLayout!==job)return;
+    job.worker?.terminate();
+    pendingLayout=null;
+    if(error){
+      if(!view){
+        busy(false,'지도를 계산하지 못했습니다. '+error);
+        return;
+      }
+      query.value=activeQuery;
+      list();
+      clearQuery.hidden=!activeQuery;
+      restoreRound(chart.params.outerRound);
+      frames=renderedFrames;
+      linkedAgency=agency;
+      setFields(view.activeFields);
+      updateChecks();
+      syncLink();
+      busy(false,'지도를 계산하지 못해 이전 선택을 유지했습니다. '+error);
+    }else show(vertices);
+  };
+  if(preset){
+    // If a cached polygon file is unavailable the rows can still be laid out locally.
+    const vertices=await asset(preset).catch(()=>null);
+    if(pendingLayout!==job)return;
+    if(vertices)return finish(vertices);
+  }
+  try{
+    const [code,positions]=await Promise.all([asset('layout'),asset('positions')]);
+    if(pendingLayout!==job)return;
+    const workerURL=URL.createObjectURL(code);
+    try{job.worker=new Worker(workerURL)}
+    finally{URL.revokeObjectURL(workerURL)}
+    job.worker.onmessage=({data})=>finish(data.polygons,data.error);
+    job.worker.onerror=e=>finish(null,e.message||'계산 오류');
+    const projection=Object.fromEntries(chosen.slice(0,3).map(field=>[field,positions[field]]));
+    job.worker.postMessage({rows:source,levels:chosen,outerRound,projection,groups});
+  }catch(error){
+    console.error(error);
+    finish(null,'계산 자료를 불러오지 못했습니다.');
+  }
+}
+// Show the value during a drag, then run the full layout once on release.
+roundInput.oninput=displayRound;
+roundInput.onchange=()=>{displayRound();regroup()};
+$('#checks').onchange=regroup;
+palette.onchange=()=>{
+  syncLink();
+  if(!view)return;
+  const {colors,groupColors}=workColors(view.activeFields);
+  Object.assign(chart.params,{colors,groupColors});
+  const byName=new Map(groupColors.map(g=>[g.key,g.color]));
+  chart.regionColor.range(chart.regionColor.domain().map((key,i)=>byName.get(key)??colors[i%colors.length]));
+  showWorkKey();
+  VoronoiBubbleHelpers.colorHierarchy(chart,view.root);
+  view.labelFrame=null;
+  view.draw();
+  const scroll=$('#list').scrollTop;
+  panel();
+  $('#list').scrollTop=scroll;
+};
+// A Korean IME can keep the last syllable composing until focus moves.
+// Debounce the actual input value and ignore the duplicate commit event.
+function search(){
+  syncLink();
+  if(query.value.trim()===activeQuery && !pendingLayout && !searchTimer)return;
+  cancelLayout();
+  const term=normalize(query.value);
+  newBubble.hidden=true;
+  clearQuery.hidden=!term;
+  if(!term)return regroup();
+  searchTimer=setTimeout(regroup,180);
+}
+query.oninput=search;
+query.oncompositionend=search;
+clearQuery.onclick=()=>{
+  query.value='';
+  query.focus();
+  search();
+};
+$('#home').onclick=()=>choose(view.root);
+$('#back').onclick=back;
+$('#plus').onclick=()=>view.scaleBy(1.7);
+$('#minus').onclick=()=>view.scaleBy(1/1.7);
+// Keep the existing hash format. URLSearchParams distinguishes an AND (+)
+// from an OR (space), including searches copied during the input debounce.
+function syncLink(){
+  const url=new URL(location.href);
+  const params=new URLSearchParams(url.hash.slice(1));
+  const selectedFields=inputs.filter(i=>i.checked).map(i=>i.value).join(',');
+  const values={
+    q:query.value.trim(),
+    basis:'',
+    bubble:frames.length ? JSON.stringify(frames) : '',
+    agency:linkedAgency,
+    levels:selectedFields===data.defaultFields.join(',') ? '' : selectedFields,
+    palette:palette.value===palette.options[0].value ? '' : palette.value,
+    outerRound:roundInput.valueAsNumber===data.outerRound ? '' : roundInput.value
+  };
+  for(const [key,value] of Object.entries(values)){
+    if(value)params.set(key,value);
+    else params.delete(key);
+  }
+  url.hash=params.toString().replaceAll('+','%20');
+  if(url.href!==location.href)history.replaceState(history.state,'',url);
+}
+function restoreLink(){
+  const params=new URLSearchParams(location.hash.slice(1));
+  const requestedAgency=params.get('agency');
+  linkedAgency=rows.some(row=>row.부처===requestedAgency) ? requestedAgency : '';
+  restoreFrames(params.get('bubble'));
+  setFields(params.get('levels')?.split(',') ?? data.defaultFields);
+  const color=params.get('palette');
+  palette.value=Array.from(palette.options).some(o=>o.value===color) ? color : palette.options[0].value;
+  const shape=params.get('outerRound')?.trim();
+  restoreRound(shape && +shape>=0 && +shape<=100 ? +shape : data.outerRound);
+  query.value=params.get('q')??'';
+  regroup({reset:true});
+}
+$('#budget-map').inert=false;
+window.addEventListener('hashchange',restoreLink);
+restoreLink();
+document.addEventListener('keydown',e=>{
+  if(!optionsPanel.hidden && e.key==='Escape'){
+    e.preventDefault();
+    setOptionsOpen(false);
+    optionsButton.focus();
+    return;
+  }
+  if(!view||pendingLayout||e.target.matches('input,select'))return;
+  if(e.key==='Escape')back();
+  if(e.key==='+'||e.key==='=')view.scaleBy(1.7);
+  if(e.key==='-')view.scaleBy(1/1.7);
+  if(e.key==='Home')choose(view.root);
+});
+}
+start().catch(error=>{
+  document.querySelector('#budget-map').inert=false;
+  document.querySelector('#status').textContent='지도를 불러오지 못했습니다. 새로고침해 주세요.';
+  console.error(error);
+});
+</script>
+</body>
+</html>
